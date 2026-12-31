@@ -1,0 +1,40 @@
+﻿# User data / runtime state
+data/
+downloads/
+output/
+thumbs/
+covers/
+exports/
+tmp/
+tmp-*/
+link-thumbs/
+settings.json
+link-results.json
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+launcher.log
+
+# Local binaries and caches
+node_modules/
+.cache-bin/
+.cache/
+*.part
+*.tmp
+*.log
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Build output (releases are attached to GitHub Releases)
+release/
+dist/
+
+# Compiled launcher binary (build from electron/MediaScopeLauncher.cs)
+electron/MeowParse.exe

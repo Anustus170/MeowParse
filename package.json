@@ -1,0 +1,43 @@
+{
+  "name": "meowparse",
+  "version": "1.0.0",
+  "private": true,
+  "productName": "MeowParse",
+  "author": "Czz",
+  "description": "MeowParse（喵解析）— 本地音视频解析、播放与链接下载工具（PC 桌面版）",
+  "main": "electron/main.cjs",
+  "bin": {
+    "media-scope": "bin/media-scope.js"
+  },
+  "scripts": {
+    "start": "node bin/media-scope.js",
+    "start:no-open": "node bin/media-scope.js --no-open",
+    "desktop": "electron . --window",
+    "fixtures": "node tools/make-fixtures.cjs",
+    "build:core": "node tools/build-web-core.cjs",
+    "test:links": "node tests/links.test.cjs",
+    "package:win": "node tools/package-apps.cjs",
+    "test": "node tests/api.e2e.cjs",
+    "test:core": "node tests/web-core.test.cjs",
+    "test:desktop": "node tests/desktop-main.test.cjs",
+    "test:desktop:ui": "node tests/desktop-ui.test.cjs",
+    "test:features": "node tests/features.test.cjs",
+    "icons": "python tools/make-app-icon.py",
+    "test:links:api": "node tests/link-api.e2e.cjs",
+    "test:links:online": "node tests/link-api.e2e.cjs",
+    "test:douyin": "node tests/douyin-cut.test.cjs",
+    "test:editor": "node tools/test-editor-geometry.cjs",
+    "test:douyin:live": "node tests/douyin-cut.test.cjs",
+    "test:archive": "node tests/archive-editor-gallery.test.cjs",
+    "test:live": "node tests/live-tasks-cleanup.test.cjs",
+    "test:slideshow": "node tests/slideshow-i18n.test.cjs",
+    "test:tasks": "node tests/task-bulk-clear.test.cjs",
+    "test:media": "node tests/media-actions.test.cjs",
+    "test:recycle": "node tests/recycle-bin.test.cjs"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {},
+  "optionalDependencies": {}
+}
